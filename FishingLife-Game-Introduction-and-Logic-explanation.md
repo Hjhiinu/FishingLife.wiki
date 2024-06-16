@@ -2,7 +2,7 @@ Only the fishing rod of this mod can be used to play the fishing game, and only 
 
 <img width="1083" alt="教程" src="https://github.com/Hjhiinu/FishingLife/assets/144960381/c353ccce-fa4e-459d-8b8d-4716a406a1d9">
 
-The fishing game occurs when a fish is hooked, and the player right-clicks the fishing rod. There are four different value bars. From top to bottom, they are game time (1), fish's stamina (2), line tension (3), and the player's interaction bar with the fish (4). The buttons to control the fishing game can be customized in the button settings.
+The fishing game occurs when a fish is hooked, and the player right-clicks the fishing rod. There are four different value bars. From top to bottom, they are game time (1), fish's energy (2), line tension (3), and the player's interaction bar with the fish (4). The buttons to control the fishing game can be customized in the button settings.
 
 (1) Game time: Game time refers to the effective time of the fishing game, which is 900 ticks (45 seconds). As the game progresses, the game time will decrease evenly. Only during these 45 seconds can the player catch a fish. If the player fails, the fishing rod used by the player will suffer slightly more wear.
 
@@ -10,4 +10,4 @@ The fishing game occurs when a fish is hooked, and the player right-clicks the f
 
 (4) Interaction bar for players fighting with fish: Just like the horizontal Stardew Valley game, the player's main task is to move the gray rectangular box so that the fish overlaps with it, thereby consuming the fish's energy. In the default setting, it is "[" (left), "]" (right). The fish currently has three different random speeds, and the duration is also random.
 
-(2) Fish's stamina: As mentioned above, if the rectangular box controlled by the player overlaps with the fish icon, the fish's energy is judged to be decreasing; if they do not overlap, the fish's energy will slowly increase (the game is set in each tick, the ratio of the increase to the decrease value is 3:1). If the player can reduce the fish's energy to 0 within the effective game time, the fishing game is judged to be successful.
+(2) Fish's energy: As mentioned above, if the rectangular box controlled by the player overlaps with the fish icon, the fish's energy is judged to be decreasing; if they do not overlap, the fish's energy will slowly increase (the game is set in each tick, the ratio of the increase to the decrease value is 3:1). If the player can reduce the fish's energy to 0 within the effective game time, the fishing game is judged to be successful.
